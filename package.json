@@ -23,7 +23,7 @@
       "properties": {
         "vscode-mcp-server.port": {
           "type": "number",
-          "default": 3000,
+          "default": 13009,
           "minimum": 1024,
           "maximum": 65535,
           "description": "The port number for the MCP server"
@@ -94,7 +94,9 @@
     "watch": "tsc -watch -p ./",
     "pretest": "npm run compile && npm run lint",
     "lint": "eslint src",
-    "test": "vscode-test"
+    "test": "vscode-test",
+    "build:vsix": "vsce package",
+    "install:local": "npm run build:vsix && code --install-extension $(ls -t vscode-mcp-server-*.vsix | head -n 1)"
   },
   "devDependencies": {
     "@modelcontextprotocol/inspector": "github:modelcontextprotocol/inspector",

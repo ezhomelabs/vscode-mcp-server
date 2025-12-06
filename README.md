@@ -13,6 +13,14 @@ https://github.com/user-attachments/assets/20b87dfb-fc39-4710-a910-b9481dde1e90
 
 1. Install the extension from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=JuehangQin.vscode-mcp-server) or clone this repository and run `npm install` and `npm run compile` to build it.
 
+## Local Build & Install for Testing
+
+Make sure the `code` CLI is available (`Command Palette` → `Shell Command: Install 'code' command in PATH`).
+
+1. Build a `.vsix` package: `npm run build:vsix` (output in the repo root).
+2. Install the latest built package into VS Code: `npm run install:local`.
+3. Restart VS Code or reload the window to pick up the new build.
+
 ## Claude Desktop Configuration
 
 Claude Desktop can be configured to use this extension as an MCP server. To do this, your `claude_desktop_config.json` file should look like this:
